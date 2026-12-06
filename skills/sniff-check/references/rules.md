@@ -37,8 +37,11 @@ start a code-review delivery cycle.
    multiple features go into separate requests even when related, as long as
    they can be reviewed and delivered independently. Never default to an
    all-in-one request.
-2. Base the branch on the latest target branch with a clean worktree and read
-   the full diff.
+2. Base new work on the latest target branch. Before starting or resuming
+   development in a fork, fetch the original repository's default branch;
+   merge any new upstream commits into the working branch, resolve conflicts
+   and verify the integration before continuing. Read the full diff with a
+   clean worktree.
 3. Check implementation, configuration, contracts, state, security, naming,
    verification, and delivery residue against the rules below.
 4. Run the narrowest relevant format checks, lint, tests, and at least one
